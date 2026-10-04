@@ -1,0 +1,13 @@
+Sample	Sequencing data	DNA material	Role	Run	File	MD5	Download URL
+LCL5	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_D5_20160806	Target (standard-depth option)	HRR778226	HRR778226_f1.fastq.gz	636b5f8ba662169eeef302ae3d8a66e6	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778226/HRR778226_f1.fastq.gz
+LCL5	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_D5_20160806	Target (standard-depth option)	HRR778226	HRR778226_r2.fastq.gz	816ae67e2cb1f2da2a9a5c8274fd07aa	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778226/HRR778226_r2.fastq.gz
+LCL7	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_F7_20160806	Pooled-parent normal	HRR778228	HRR778228_f1.fastq.gz	0705f1e31f5bd7a4b36a0337671e431c	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778228/HRR778228_f1.fastq.gz
+LCL7	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_F7_20160806	Pooled-parent normal	HRR778228	HRR778228_r2.fastq.gz	2d67933af3e6f4563a1f3bda7fd6ec6e	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778228/HRR778228_r2.fastq.gz
+LCL8	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_M8_20160806	Pooled-parent normal	HRR778229	HRR778229_f1.fastq.gz	9064059daf9272427f5e39442668f1fc	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778229/HRR778229_f1.fastq.gz
+LCL8	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_M8_20160806	Pooled-parent normal	HRR778229	HRR778229_r2.fastq.gz	c62e972166461846694380696f13269c	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778229/HRR778229_r2.fastq.gz
+LCL5	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_D5_20160806	Target (high-depth option)	HRR778278	HRR778278_f1.fastq.gz	5b1a7742beca2436cbe1e1ccc4c5fd41	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778278/HRR778278_f1.fastq.gz
+LCL5	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_D5_20160806	Target (high-depth option)	HRR778278	HRR778278_r2.fastq.gz	dd70d0a73d1eec24c5f2438c467d4a9e	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778278/HRR778278_r2.fastq.gz
+LCL5	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_D5_20160806	Target (high-depth option)	HRR778279	HRR778279_f1.fastq.gz	152ac97b3cb367a1add1cbd178e25eb8	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778279/HRR778279_f1.fastq.gz
+LCL5	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_D5_20160806	Target (high-depth option)	HRR778279	HRR778279_r2.fastq.gz	053934609ec11cd26a89db86eced6dbd	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778279/HRR778279_r2.fastq.gz
+LCL5	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_D5_20160806	Target (high-depth option)	HRR778280	HRR778280_f1.fastq.gz	e05c14b3db54a7cac6fa336b0400c034	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778280/HRR778280_f1.fastq.gz
+LCL5	DNBSEQ-T7 (NGS)	FDU_Quartet_DNA_D5_20160806	Target (high-depth option)	HRR778280	HRR778280_r2.fastq.gz	b8285adebb9e10527d0887bb5f1b049b	https://download.cncb.ac.cn/gsa-human/HRA001859/HRR778280/HRR778280_r2.fastq.gz

@@ -1,0 +1,5 @@
+# Scientific contract
+
+The Chinese Quartet benchmark v1.0 comprises 1,191 exact GRCh38 biallelic positive SNVs (1,126 Core; 65 Curated family-resolved) and a 2,057,510,287-bp comparison region. Construction used all four family members, short-read and HiFi data, and paired GRCh38 and CPC1+HPRC1 workflows. The same reads aligned to different references are paired measurements.
+
+The [Zenodo VCF](https://doi.org/10.5281/zenodo.23131138) defines the positive denominator. A query TP is an exact somatic FILTER=PASS `CHROM:POS:REF:ALT` match; unmatched positives are FN. Query VAF is descriptive, not a TP gate. Exact presence before PASS filtering is a separate endpoint only when the supplied VCF retains filtered records. The comparison BED is not an exhaustive allele-level negative set; query-only calls cannot automatically be called FP. Precision, PPV and F1 are not established by this release. See the [machine-readable contract](../release/CONTRACT.json) and [limitations](known_limitations.md).

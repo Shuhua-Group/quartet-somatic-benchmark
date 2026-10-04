@@ -1,0 +1,14 @@
+Recommended DNA sequencing data for Chinese Quartet LCL5 benchmarking
+
+Select one D5 target option:
+- High-depth NGS: combine HRR778278, HRR778279 and HRR778280.
+- Standard-depth NGS: HRR778226.
+For tumour-normal calling, combine LCL7 HRR778228 and LCL8 HRR778229 as the parental normal. Do not combine both target options unless explicitly studying a different depth design.
+
+The TSV lists 12 FASTQ files from six DNBSEQ-T7 runs, with source-registered MD5 values and individual download URLs. D5 runs are registered to FDU_Quartet_DNA_D5_20160806, the construction material's DNA sample record. A matching registration does not prove aliquot or passage equivalence. These target reads are distinct from the registered construction runs; prior analytical use must be disclosed rather than labelled strictly held-out validation.
+
+Construction-only inputs, the construction-source HiFi runs reused by RUN02, the ONT compatibility-assessment BAM and the 2017 NovaSeq material-shift dataset are not included in this recommendation list. No separate HiFi or ONT dataset is recommended here without verified material compatibility. Complete construction provenance remains in the scientific audit rather than this user download list.
+
+Data source: GSA-Human HRA001859; original access and reuse conditions apply. Download links refer to third-party FASTQs, not redistributed DNA or locally hosted sequencing data. Verify each downloaded file against its registered MD5. The checksums were not recomputed from full FASTQ downloads for this list.
+
+Use GRCh38-normalized biallelic somatic PASS alleles for exact CHROM:POS:REF:ALT matching to the released positive VCF. Positive-site recovery does not require query VAF to remain at 5–30%. The comparison BED does not make every query-only allele a false positive; this release does not establish precision or F1.

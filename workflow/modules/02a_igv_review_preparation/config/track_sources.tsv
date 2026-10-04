@@ -1,0 +1,17 @@
+track_id	platform	reference_lane	sample	chrom_mode	bam_pattern	provenance
+NGS.linear.LCL5	NGS	linear_GRCh38	LCL5	CHR	/path/to/NGS/linear/LCL5.{CHR}.bam	frozen_LCL5
+NGS.linear.LCL6.clean	NGS	linear_GRCh38	LCL6	ALL	/path/to/NGS/linear/LCL6.clean.bam	clean_LCL6
+NGS.linear.LCL7	NGS	linear_GRCh38	LCL7	CHR	/path/to/NGS/linear/LCL7.{CHR}.bam	frozen_parent
+NGS.linear.LCL8	NGS	linear_GRCh38	LCL8	CHR	/path/to/NGS/linear/LCL8.{CHR}.bam	frozen_parent
+HiFi.linear.LCL5	HiFi	linear_GRCh38	LCL5	ALL	/path/to/HiFi/linear/LCL5.bam	frozen_HiFi
+HiFi.linear.LCL6	HiFi	linear_GRCh38	LCL6	ALL	/path/to/HiFi/linear/LCL6.bam	frozen_HiFi
+HiFi.linear.LCL7	HiFi	linear_GRCh38	LCL7	ALL	/path/to/HiFi/linear/LCL7.bam	frozen_HiFi
+HiFi.linear.LCL8	HiFi	linear_GRCh38	LCL8	ALL	/path/to/HiFi/linear/LCL8.bam	frozen_HiFi
+NGS.graph.LCL5	NGS	graph_CPC1_HPRC1	LCL5	CHR	/path/to/NGS/graph/LCL5.{CHR}.bam	pan4somatic_output
+NGS.graph.LCL6.clean	NGS	graph_CPC1_HPRC1	LCL6	CHR	/path/to/NGS/graph/LCL6.{CHR}.clean.bam	pan4somatic_output_clean_LCL6
+NGS.graph.LCL7	NGS	graph_CPC1_HPRC1	LCL7	CHR	/path/to/NGS/graph/LCL7.{CHR}.bam	pan4somatic_output
+NGS.graph.LCL8	NGS	graph_CPC1_HPRC1	LCL8	CHR	/path/to/NGS/graph/LCL8.{CHR}.bam	pan4somatic_output
+HiFi.graph.LCL5	HiFi	graph_CPC1_HPRC1	LCL5	ALL	/path/to/HiFi/graph/LCL5.bam	pan4somatic_output
+HiFi.graph.LCL6	HiFi	graph_CPC1_HPRC1	LCL6	ALL	/path/to/HiFi/graph/LCL6.bam	pan4somatic_output
+HiFi.graph.LCL7	HiFi	graph_CPC1_HPRC1	LCL7	ALL	/path/to/HiFi/graph/LCL7.bam	pan4somatic_output
+HiFi.graph.LCL8	HiFi	graph_CPC1_HPRC1	LCL8	ALL	/path/to/HiFi/graph/LCL8.bam	pan4somatic_output

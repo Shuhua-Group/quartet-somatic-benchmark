@@ -1,0 +1,2 @@
+analysis_id	sample	platform	reference_representation	coordinate_system	vcf_path	vcf_sha256	bam_path	bam_sha256	pan4somatic_version
+REPLACE	LCL5	NGS	graph	GRCh38	/path/to/normalized.vcf.gz	REPLACE_64_HEX	/path/to/projected.bam	REPLACE_64_HEX	REPLACE_VERSION

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this resource, please cite the Zenodo release and the associated manuscript."
+title: "Pangenome-informed, family-resolved subclonal SNV benchmark for Chinese Quartet LCL5"
+version: 1.0
+date-released: 2026-10-04
+type: dataset
+authors:
+  - family-names: Tang
+    given-names: Xia
+repository-code: "https://github.com/Shuhua-Group/quartet-somatic-benchmark"
+url: "https://doi.org/10.5281/zenodo.23131138"
+doi: 10.5281/zenodo.23131138
+keywords:
+  - somatic SNV
+  - low-VAF
+  - benchmark
+  - Chinese Quartet
+  - pangenome
+  - family-resolved benchmarking

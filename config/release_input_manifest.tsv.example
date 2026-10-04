@@ -1,0 +1,4 @@
+logical_name	role	persistent_id_or_access_route	local_path	bytes	sha256	genome_build	producing_software	software_version	access_status
+GRCh38_no_alt_fasta	reference	REPLACE_ACCESSION	/path/to/GRCh38_no_alt.fa	REPLACE	REPLACE_64_HEX	GRCh38	NCBI	REPLACE	PUBLIC
+pan4somatic_graph_outputs	upstream_normalized_callsets	REPLACE_DOI_OR_MANIFEST	/path/to/pan4somatic_outputs.tsv	REPLACE	REPLACE_64_HEX	GRCh38	pan4somatic	REPLACE_TAG_OR_COMMIT	REPLACE
+review_truth_crosswalk	frozen_review_state	REPLACE_DOI_OR_CONTROLLED_ROUTE	/path/to/review_truth_crosswalk.tsv	REPLACE	REPLACE_64_HEX	GRCh38	quartet-somatic-benchmark	REPLACE_TAG	REPLACE

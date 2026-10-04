@@ -1,0 +1,17 @@
+contract	value
+coordinate_system	GRCh38 chr1-22,X 0-based half-open BED
+positive_universe	ACGT bases derived directly from the frozen reference FASTA
+technical_evidence	16 BAMs: 2 platforms x 2 reference lanes x 4 Quartet samples
+clean_LCL6_NGS_RG	lane-specific exact three-unit ID sets; SM=LCL6; 23 graph headers identical in frozen audit
+per_dataset_callable	MAPQ>=20; baseQ>=20; platform minimum depth; depth<=3x dataset mean
+linear_family	intersection of 8 linear-lane dataset callable BEDs
+graph_family	intersection of 8 CPC1+HPRC1-lane dataset callable BEDs
+shared	linear_family intersect graph_family
+pangenome_rescued	graph_family subtract linear_family
+linear_specific	linear_family subtract graph_family
+negative_masks	SMaHT extreme and canonical CNV/LOH exclusion only
+copy_state	annotation only; never a positive eligibility gate
+same_family_germline_benchmark_mask	PROHIBITED
+positive_copy_neutral_core	PROHIBITED
+review_or_candidate_membership_input	PROHIBITED
+release_scope	independent somatic callable masks; final truth requires a separate frozen-membership integration

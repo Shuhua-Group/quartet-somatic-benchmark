@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+set -Eeuo pipefail
+PKG_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+: "${PRIMARY_MEMBERSHIP_IDS:?export PRIMARY_MEMBERSHIP_IDS}"
+: "${PRIMARY_SCORING_IDS:?export PRIMARY_SCORING_IDS}"
+: "${TARGET_VAF_MODEL:?export TARGET_VAF_MODEL}"
+: "${MATCHED_R_ENV:?export MATCHED_R_ENV}"
+: "${OUT_BASE:?export OUT_BASE}"
+: "${NCORES:=4}"
+OUT="$OUT_BASE/glmm_b";[[ ! -e "$OUT/completed.txt" ]]||{ echo "GLMM_B=ALREADY_COMPLETE";exit 0; };mkdir -p "$OUT/input" "$OUT/models"
+python3 "$PKG_DIR/scripts/prepare_glmm_b.py" --membership-ids "$PRIMARY_MEMBERSHIP_IDS" --scoring-ids "$PRIMARY_SCORING_IDS" --target-model "$TARGET_VAF_MODEL" --output "$OUT/input"
+OMP_NUM_THREADS="$NCORES" OPENBLAS_NUM_THREADS="$NCORES" "$MATCHED_R_ENV/bin/Rscript" "$PKG_DIR/scripts/run_glmm_b.R" "$OUT/input" "$OUT/models" "$NCORES"
+find "$OUT" -type f ! -name outputs.sha256 ! -name completed.txt -print0 | sort -z | xargs -0 sha256sum > "$OUT/outputs.sha256"
+date -Is > "$OUT/completed.txt"
+echo "GLMM_B_RELEASE=ANALYSIS_COMPLETE output=$OUT"

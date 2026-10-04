@@ -1,0 +1,13 @@
+CHANGELOG.md
+README.md
+PACKAGE_MANIFEST.txt
+VERSION
+config/project.env
+config/track_sources.tsv
+run.sh
+scripts/build_igv_batches.py
+scripts/freeze_tracks.py
+stages/00_freeze_tracks.sh
+stages/01_build_review_batches.sh
+stages/02_render_offline.sh
+tests/smoke_test.sh

@@ -1,0 +1,2 @@
+unit_id	sample	platform	unit_type	library_id	sequencing_site	run_date	material_id	material_lot	biospecimen_id	extraction_date	cell_passage	extraction_protocol	provenance_source	provenance_status
+REPLACE_UNIT	LCL5	NGS	FLOWCELL_LANE	REPLACE_LIBRARY	REPLACE_SITE	YYYYMMDD	REPLACE_MATERIAL	REPLACE_LOT	REPLACE_BIOSPECIMEN	YYYYMMDD	REPLACE	REPLACE_PROTOCOL	REPLACE_SOURCE	COMPLETE

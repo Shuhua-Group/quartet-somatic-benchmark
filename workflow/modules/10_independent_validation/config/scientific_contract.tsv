@@ -1,0 +1,11 @@
+item	value
+truth_state	FROZEN_NONFEEDBACK
+formal_denominator	1192_PRIMARY_SCORING_SNVS
+scoring_bed_bp	2140707721
+variant_match	EXACT_CHROM_POS_REF_ALT
+strict_recovery	FILTER_PASS
+raw_presence	DIAGNOSTIC_ONLY
+query_only	NOT_AUTOMATIC_FALSE_POSITIVE
+precision_f1	PROHIBITED_WITHOUT_ADJUDICATED_NEGATIVE_UNIVERSE
+final_hifi_pass_recovery	1144_OF_1192
+final_hifi_raw_presence	1190_OF_1192

@@ -1,0 +1,10 @@
+field	value
+family_recount_loci	54712
+analytical_loci	2115
+material_change_threshold	ABSOLUTE_GRAPH_MINUS_LINEAR_VAF_GE_1_PERCENTAGE_POINT
+short_read_materially_changed	216
+hifi_materially_changed	123
+eligibility_changed	35
+grch38_eligible_only	27
+cpc1_hprc1_eligible_only	8
+interpretation	REFERENCE_ASSOCIATED_WORKFLOW_EFFECT_NOT_RAW_PASS_SET_DIFFERENCE

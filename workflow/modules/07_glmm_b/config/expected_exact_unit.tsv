@@ -1,0 +1,5 @@
+target	platform	n_technical_molecular_units	estimate	p_two_sided_exact	p_holm_four_strata
+LCL5	NGS	8	-7.601685231162924e-05	0.1015625	0.40625
+LCL5	HIFI	5	-8.485059414902199e-05	0.5625	1.0
+LCL6	NGS	11	-5.4898328967379735e-06	0.931640625	1.0
+LCL6	HIFI	5	0.0	1.0	1.0

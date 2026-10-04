@@ -1,0 +1,17 @@
+dataset_id	sample	platform	lane	bam_mode	bam_template
+NGS_GRCh38_linear_LCL5	LCL5	NGS	linear	sharded	/path/to/NGS/linear/LCL5.{chrom}.bam
+NGS_GRCh38_linear_LCL6	LCL6	NGS	linear	whole	/path/to/NGS/linear/LCL6.bam
+NGS_GRCh38_linear_LCL7	LCL7	NGS	linear	sharded	/path/to/NGS/linear/LCL7.{chrom}.bam
+NGS_GRCh38_linear_LCL8	LCL8	NGS	linear	sharded	/path/to/NGS/linear/LCL8.{chrom}.bam
+HiFi_GRCh38_linear_LCL5	LCL5	HiFi	linear	whole	/path/to/HiFi/linear/LCL5.bam
+HiFi_GRCh38_linear_LCL6	LCL6	HiFi	linear	whole	/path/to/HiFi/linear/LCL6.bam
+HiFi_GRCh38_linear_LCL7	LCL7	HiFi	linear	whole	/path/to/HiFi/linear/LCL7.bam
+HiFi_GRCh38_linear_LCL8	LCL8	HiFi	linear	whole	/path/to/HiFi/linear/LCL8.bam
+NGS_GRCh38_graph_LCL5	LCL5	NGS	graph	sharded	/path/to/NGS/graph/LCL5.{chrom}.bam
+NGS_GRCh38_graph_LCL6	LCL6	NGS	graph	sharded	/path/to/NGS/graph/LCL6.{chrom}.bam
+NGS_GRCh38_graph_LCL7	LCL7	NGS	graph	sharded	/path/to/NGS/graph/LCL7.{chrom}.bam
+NGS_GRCh38_graph_LCL8	LCL8	NGS	graph	sharded	/path/to/NGS/graph/LCL8.{chrom}.bam
+HiFi_GRCh38_graph_LCL5	LCL5	HiFi	graph	whole	/path/to/HiFi/graph/LCL5.bam
+HiFi_GRCh38_graph_LCL6	LCL6	HiFi	graph	whole	/path/to/HiFi/graph/LCL6.bam
+HiFi_GRCh38_graph_LCL7	LCL7	HiFi	graph	whole	/path/to/HiFi/graph/LCL7.bam
+HiFi_GRCh38_graph_LCL8	LCL8	HiFi	graph	whole	/path/to/HiFi/graph/LCL8.bam

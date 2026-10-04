@@ -1,0 +1,8 @@
+field	value
+primary_scoring	1192
+linear_specific_scoring	19
+pangenome_rescued_scoring	14
+linear_query_role	DESCRIPTIVE_NOT_MATCHED_REFERENCE_COMPARISON
+paired_evidence	LCL5_NGS_AND_HIFI_LINEAR_VS_PANGENOME_CPC1HPRC1
+membership_change	PROHIBITED
+caller_comparison	DEFERRED_TO_FROZEN_INDEPENDENT_CALLER_MANIFEST

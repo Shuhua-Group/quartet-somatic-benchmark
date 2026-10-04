@@ -1,0 +1,33 @@
+project:
+  children: [LCL5, LCL6]
+  parents: [LCL7, LCL8]
+references:
+  GRCh38:
+    fasta: ${REFERENCE}
+scope:
+  variant_types: [SNV]
+  contigs: [chr1, chr2, chr3, chr4, chr5, chr6, chr7, chr8, chr9, chr10, chr11, chr12, chr13, chr14, chr15, chr16, chr17, chr18, chr19, chr20, chr21, chr22, chrX]
+resources:
+  germline_truth_vcfs: {}
+  easy_to_map_bed: ${SMAHT_EASY_BED}
+  difficult_bed: ${SMAHT_DIFFICULT_BED}
+  extreme_bed: ${SMAHT_EXTREME_BED}
+  homopolymer_bed: ""
+thresholds:
+  pooled_confidence: 0.99
+  platform_confidence: 0.95
+  benchmark_scope_lower_ci: 0.05
+  strict_negative_upper_ci: 0.02
+  screen_upper_ci: 0.03
+  platform_lower_ci_easy: 0.01
+  family_platform_lower_ci: 0.01
+  tgs_lower_ci_difficult: 0.05
+  primary_vaf_max: 0.30
+  min_alt_per_platform: 2
+  min_depth_ngs: 100
+  min_depth_tgs: 30
+  max_cross_platform_vaf_delta: 0.10
+vaf_analysis:
+  sensitivity_present_lower_ci: [0.03, 0.04, 0.05]
+  sensitivity_absent_upper_ci: [0.01, 0.02, 0.03]
+  sensitivity_vaf_delta: [0.05, 0.075, 0.10]

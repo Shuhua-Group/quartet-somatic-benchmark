@@ -1,0 +1,5 @@
+dataset_id	target_sample	platform	reference_space	reference_arm	call_mode	caller	role	vcf_glob
+NGS_linear_LCL5	LCL5	NGS	GRCh38	linear_GRCh38	paired	Mutect2	discovery	/path/to/NGS/linear/LCL5.chr*.vcf.gz
+HIFI_linear_LCL5	LCL5	TGS	GRCh38	linear_GRCh38	paired	DeepSomatic	discovery	/path/to/HiFi/linear/LCL5.vcf.gz
+NGS_graph_LCL5	LCL5	NGS	GRCh38	graph_CPC1_HPRC1	paired	Mutect2	discovery	/path/to/pan4somatic/NGS/graph/LCL5.chr*.vcf.gz
+HIFI_graph_LCL5	LCL5	TGS	GRCh38	graph_CPC1_HPRC1	paired	DeepSomatic	discovery	/path/to/pan4somatic/HiFi/graph/LCL5.vcf.gz

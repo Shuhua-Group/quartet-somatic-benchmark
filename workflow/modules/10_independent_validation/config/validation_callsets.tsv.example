@@ -1,0 +1,4 @@
+callset_id	platform	caller	reference	mode	normal	tumor_depth	vcf_path	sample	exclude_swapped
+RUN01_ONT_GRCh38_ClairS_TO	ONT	ClairS-TO	GRCh38	Tumor-only	None	SITE_REPORTED	/path/to/D5_LCL.RUN01_ONT.GRCh38.ClairS_TO.snv.allchr.vcf.gz	D5_LCL	0
+RUN02_HiFi_GRCh38_DeepSomatic_TO	PacBio HiFi	DeepSomatic-TO	GRCh38	Tumor-only	None	SITE_REPORTED	/path/to/D5_LCL.RUN02_HiFi.GRCh38.DeepSomaticTO.allchr.vcf.gz	D5_LCL	0
+RUN04_NGS_CHM13_Strelka2_TN	NGS	Strelka2	CHM13_to_GRCh38	Tumor-normal	SITE_REPORTED	SITE_REPORTED	/path/to/D5_LCL.RUN04_CHM13.Strelka2.liftOver_GRCh38.vcf.gz	D5_LCL	1

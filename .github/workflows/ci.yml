@@ -1,0 +1,43 @@
+name: public-repository-audit
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: pip
+          cache-dependency-path: environment/requirements-test.txt
+      - name: Install Python test dependencies
+        run: python -m pip install --disable-pip-version-check -r environment/requirements-test.txt
+      - name: Install ShellCheck
+        run: sudo apt-get update && sudo apt-get install -y shellcheck
+      - name: ShellCheck executable workflow scripts
+        run: find . -type f \( -name '*.sh' -o -name '*.sbatch' \) -print0 | xargs -0 shellcheck -S error -x -e SC1090,SC1091
+      - name: Static and regression tests
+        run: bash tests/run_all.sh
+
+  r-parse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.4.3'
+      - name: Parse every R source file
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          while IFS= read -r file; do
+            Rscript -e "parse(file=commandArgs(TRUE)[1])" "$file"
+          done < <(find . -type f -name '*.R' | sort)
+          echo R_SOURCE_PARSE=PASS
