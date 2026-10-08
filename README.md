@@ -52,4 +52,6 @@ This repository contains analysis code and the repository-specific overview only
 
 Tang, Xia. *Pangenome-informed, family-resolved subclonal SNV benchmark for Chinese Quartet LCL5*, v1.0. Zenodo. [doi:10.5281/zenodo.23131138](https://doi.org/10.5281/zenodo.23131138). Data: CC BY 4.0; code: BSD 3-Clause. Upstream alignment and calling: [pan4somatic](https://github.com/Shuhua-Group/pan4somatic).
 
-Correspondence: Prof. Shuhua Xu ([xushua@fudan.edu.cn](mailto:xushua@fudan.edu.cn)). Technical questions: Dr. Xia Tang ([tang.xia@fudan.edu.cn](mailto:tang.xia@fudan.edu.cn)).
+## Contact
+
+Correspondence and requests for materials should be addressed to **Prof. Shuhua Xu** ([xushua@fudan.edu.cn](mailto:xushua@fudan.edu.cn)). For technical questions and bug reports, please contact **Dr. Xia Tang** ([tang.xia@fudan.edu.cn](mailto:tang.xia@fudan.edu.cn)).
