@@ -13,10 +13,12 @@ Get the benchmark from the [Zenodo v1.0 record](https://zenodo.org/records/23131
 | Positive SNV VCF | The 1,191 exact positive alleles |
 | VCF index | Tabix index for the VCF |
 | Comparison BED | Region in which the benchmark is intended to be compared |
+| [Original 16-track IGV snapshots](https://zenodo.org/records/23131138/files/Chinese_Quartet_LCL5_original_IGV_1191_v1.0.zip?download=1) | Original images for all 1,191 benchmark-positive SNVs in a single ZIP (`Chinese_Quartet_LCL5_original_IGV_1191_v1.0.zip`) |
 | Recommended DNA manifest | Source FASTQ links and MD5 checksums for the recommended 2016 LCL5 and pooled-parent material |
-| SHA-256 checksums | Integrity check for the five release files |
+| Release README | File descriptions and benchmark scope |
+| SHA-256 checksums | Integrity check for the six data and documentation files |
 
-Download all five files into one directory and run `shasum -a 256 -c SHA256SUMS.txt` there. The [machine-readable release contract](release/CONTRACT.json) records the expected filenames, checksums and scientific scope.
+Download the six files listed in `SHA256SUMS.txt`, together with `SHA256SUMS.txt`, into one directory and run `shasum -a 256 -c SHA256SUMS.txt` there. The [machine-readable release contract](release/CONTRACT.json) records the expected filenames, checksums and scientific scope.
 
 ## Evaluate a somatic callset
 

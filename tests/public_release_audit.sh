@@ -51,7 +51,8 @@ assert contract["zenodo_doi"] == "10.5281/zenodo.23131138"
 assert contract["positive_n"] == 1191
 assert sum(contract["positive_tiers"].values()) == 1191
 assert contract["comparison_region_bp"] == 2057510287
-assert len(contract["files_sha256"]) == 5
+assert len(contract["files_sha256"]) == 6
+assert contract["files_sha256"]["Chinese_Quartet_LCL5_original_IGV_1191_v1.0.zip"] == "7be31cdcd4c4659e8049c8aa28327b7ddb39815e91faad870620f45da089ab74"
 print("RELEASE_V1_CONTRACT=PASS")
 PY
 
