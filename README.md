@@ -1,6 +1,6 @@
 # Chinese Quartet LCL5 subclonal SNV benchmark v1.0
 
-A pangenome-informed, family-resolved benchmark of **1,191 biallelic positive SNVs** (1,126 Core; 65 Curated family-resolved) in GRCh38 coordinates. The shared callable BED spans **2,140,707,721 bp** on chromosomes 1–22 and X and contains all 1,191 positive sites. This material-specific resource does not establish when individual alleles arose.
+A pangenome-informed, family-resolved benchmark of 1,191 biallelic positive SNVs (1,126 Core; 65 Curated family-resolved) in GRCh38 coordinates. The shared callable BED spans 2,140,707,721 bp on chromosomes 1–22 and X and contains all 1,191 positive sites. This material-specific resource does not establish when individual alleles arose.
 
 ![Quartet benchmark overview](docs/assets/quartet_analysis_overview.svg)
 
