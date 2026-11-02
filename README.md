@@ -6,7 +6,7 @@ A pangenome-informed, family-resolved benchmark of **1,191 biallelic positive SN
 
 ## Download
 
-Get the benchmark from the [Zenodo v1.0 record](https://zenodo.org/records/23131138) (DOI: 10.5281/zenodo.23131138). Open its **Files** section to download the individual files; no multi-part archive is needed. The BED was corrected within v1.0 on 2026-11-02; the DOI and 1,191-positive VCF are unchanged.
+Get the benchmark from the [Zenodo v1.0 record](https://zenodo.org/records/23131138) (DOI: 10.5281/zenodo.23131138). Open its **Files** section to download the individual files; no multi-part archive is needed.
 
 | File | Purpose |
 | --- | --- |
@@ -16,10 +16,9 @@ Get the benchmark from the [Zenodo v1.0 record](https://zenodo.org/records/23131
 | Original 16-track IGV snapshots | Original images for all 1,191 benchmark-positive SNVs in a single ZIP |
 | Recommended DNA manifest | Source FASTQ links and MD5 checksums for the recommended 2016 LCL5 and pooled-parent material |
 | Release README | File descriptions and benchmark scope |
-| Callable-region provenance | Executed depth thresholds, original mask checksums and correction audit |
-| SHA-256 checksums | Integrity check for the seven data and documentation files |
+| SHA-256 checksums | Integrity check for the six data and documentation files |
 
-Download the seven files listed in `SHA256SUMS.txt`, together with `SHA256SUMS.txt`, into one directory and run `shasum -a 256 -c SHA256SUMS.txt` there. The [machine-readable release contract](release/CONTRACT.json) records the expected filenames, checksums and scientific scope.
+Download the six files listed in `SHA256SUMS.txt`, together with `SHA256SUMS.txt`, into one directory and run `shasum -a 256 -c SHA256SUMS.txt` there. The [machine-readable release contract](release/CONTRACT.json) records the expected filenames, checksums and scientific scope.
 
 ## Evaluate a somatic callset
 
