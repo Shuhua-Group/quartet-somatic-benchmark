@@ -50,8 +50,12 @@ assert contract["version"] == "1.0"
 assert contract["zenodo_doi"] == "10.5281/zenodo.23131138"
 assert contract["positive_n"] == 1191
 assert sum(contract["positive_tiers"].values()) == 1191
-assert contract["comparison_region_bp"] == 2057510287
-assert len(contract["files_sha256"]) == 6
+assert contract["callable_region_bp"] == 2140707721
+assert contract["callable_region_intervals"] == 11006084
+assert contract["all_positive_sites_in_callable"] is True
+assert contract["bed_revision_date"] == "2026-11-02"
+assert contract["files_sha256"]["Chinese_Quartet_LCL5_somatic_benchmark_v1.0_GRCh38_HPRC1CPC1.regions.bed.gz"] == "edfb3d05fef0cd849454c9747d12cf3d1c72fa5f7945b59b77296f2fdd9cbe84"
+assert len(contract["files_sha256"]) == 7
 assert contract["files_sha256"]["Chinese_Quartet_LCL5_original_IGV_1191_v1.0.zip"] == "7be31cdcd4c4659e8049c8aa28327b7ddb39815e91faad870620f45da089ab74"
 print("RELEASE_V1_CONTRACT=PASS")
 PY

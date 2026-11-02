@@ -1,6 +1,6 @@
 # 07 — Paired-reference sensitivity
 
-> Released benchmark: [v1.0](../../README.md), with 1,191 positive SNVs and a 2.058-Gb comparison region. These pages document construction analyses; user-facing positive-site scoring uses [score_positive.py](../../score_positive.py).
+> Released benchmark: [v1.0](../../README.md), with 1,191 positive SNVs and a 2.141-Gb shared callable region. These pages document construction analyses; user-facing positive-site scoring uses [score_positive.py](../../score_positive.py).
 
 ## Scientific question
 

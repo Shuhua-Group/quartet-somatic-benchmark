@@ -11,4 +11,4 @@ Construction-only inputs, the construction-source HiFi runs reused by RUN02, the
 
 Data source: GSA-Human HRA001859; original access and reuse conditions apply. Download links refer to third-party FASTQs, not redistributed DNA or locally hosted sequencing data. Verify each downloaded file against its registered MD5. The checksums were not recomputed from full FASTQ downloads for this list.
 
-Use GRCh38-normalized biallelic somatic PASS alleles for exact CHROM:POS:REF:ALT matching to the released positive VCF. Positive-site recovery does not require query VAF to remain at 5–30%. The comparison BED does not make every query-only allele a false positive; this release does not establish precision or F1.
+Use GRCh38-normalized biallelic somatic PASS alleles for exact CHROM:POS:REF:ALT matching to the released positive VCF. Positive-site recovery does not require query VAF to remain at 5–30%. The callable BED does not make every query-only allele a false positive; this release does not establish precision or F1.

@@ -1,6 +1,6 @@
 # 09 — Post-freeze evaluation
 
-> Released benchmark: [v1.0](../../README.md), with 1,191 positive SNVs and a 2.058-Gb comparison region. These pages document construction analyses; user-facing positive-site scoring uses [score_positive.py](../../score_positive.py).
+> Released benchmark: [v1.0](../../README.md), with 1,191 positive SNVs and a 2.141-Gb shared callable region. These pages document construction analyses; user-facing positive-site scoring uses [score_positive.py](../../score_positive.py).
 
 ## Scientific question
 
@@ -10,7 +10,7 @@ How well are the released positive alleles recovered in separately generated D5 
 
 - Manifest of post-freeze D5 VCFs with caller/workflow metadata, material identity, read overlap and participation in negative-space design. RUN02 reuses construction-source HiFi reads and is not read-independent validation.
 - Frozen truth registry.
-- The released 1,191 positive alleles and comparison BED.
+- The released 1,191 positive alleles and callable BED.
 
 ## Analysis
 

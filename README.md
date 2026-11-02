@@ -1,24 +1,25 @@
 # Chinese Quartet LCL5 subclonal SNV benchmark v1.0
 
-A pangenome-informed, family-resolved benchmark of **1,191 biallelic positive SNVs** (1,126 Core; 65 Curated family-resolved) in GRCh38 coordinates. The paired comparison BED spans **2,057,510,287 bp** on chromosomes 1–22 and X. This material-specific resource does not establish when individual alleles arose.
+A pangenome-informed, family-resolved benchmark of **1,191 biallelic positive SNVs** (1,126 Core; 65 Curated family-resolved) in GRCh38 coordinates. The shared callable BED spans **2,140,707,721 bp** on chromosomes 1–22 and X and contains all 1,191 positive sites. This material-specific resource does not establish when individual alleles arose.
 
 ![Quartet benchmark overview](docs/assets/quartet_analysis_overview.svg)
 
 ## Download
 
-Get the benchmark from the [Zenodo v1.0 record](https://zenodo.org/records/23131138) (DOI: 10.5281/zenodo.23131138). Open its **Files** section to download the individual files; no multi-part archive is needed.
+Get the benchmark from the [Zenodo v1.0 record](https://zenodo.org/records/23131138) (DOI: 10.5281/zenodo.23131138). Open its **Files** section to download the individual files; no multi-part archive is needed. The BED was corrected within v1.0 on 2026-11-02; the DOI and 1,191-positive VCF are unchanged.
 
 | File | Purpose |
 | --- | --- |
 | Positive SNV VCF | The 1,191 exact positive alleles |
 | VCF index | Tabix index for the VCF |
-| Comparison BED | Region in which the benchmark is intended to be compared |
+| Callable BED | Shared construction callable region, including all 1,191 positive sites |
 | Original 16-track IGV snapshots | Original images for all 1,191 benchmark-positive SNVs in a single ZIP |
 | Recommended DNA manifest | Source FASTQ links and MD5 checksums for the recommended 2016 LCL5 and pooled-parent material |
 | Release README | File descriptions and benchmark scope |
-| SHA-256 checksums | Integrity check for the six data and documentation files |
+| Callable-region provenance | Executed depth thresholds, original mask checksums and correction audit |
+| SHA-256 checksums | Integrity check for the seven data and documentation files |
 
-Download the six files listed in `SHA256SUMS.txt`, together with `SHA256SUMS.txt`, into one directory and run `shasum -a 256 -c SHA256SUMS.txt` there. The [machine-readable release contract](release/CONTRACT.json) records the expected filenames, checksums and scientific scope.
+Download the seven files listed in `SHA256SUMS.txt`, together with `SHA256SUMS.txt`, into one directory and run `shasum -a 256 -c SHA256SUMS.txt` there. The [machine-readable release contract](release/CONTRACT.json) records the expected filenames, checksums and scientific scope.
 
 ## Evaluate a somatic callset
 

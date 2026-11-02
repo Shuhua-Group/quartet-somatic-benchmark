@@ -547,7 +547,7 @@ L 97.81776 67.20433
     <text style="font-weight: 700; font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #b5651d" x="320.337" y="155.497713" transform="rotate(-0 320.337 155.497713)">Scoring tiers: 1,126 Core · 65 Curated</text>
    </g>
    <g id="text_32">
-    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #087d78" x="24.11712" y="177.690386" transform="rotate(-0 24.11712 177.690386)">Allele-aware comparison scope</text>
+    <text style="font-weight: 700; font-size: 7.4px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #087d78" x="24.11712" y="177.690386" transform="rotate(-0 24.11712 177.690386)">Shared callable region</text>
    </g>
    <g id="text_33">
     <text style="font-weight: 700; font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #087d78" x="60.96744" y="193.093236" transform="rotate(-0 60.96744 193.093236)">Family BAMs</text>
@@ -562,16 +562,16 @@ L 97.81776 67.20433
     <text style="font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5a6978" x="147.42396" y="200.964404" transform="rotate(-0 147.42396 200.964404)">candidate-blind</text>
    </g>
    <g id="text_37">
-    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #087d78" x="229.62852" y="193.135236" transform="rotate(-0 229.62852 193.135236)">Protections</text>
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #087d78" x="229.62852" y="193.135236" transform="rotate(-0 229.62852 193.135236)">Exclusions</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5a6978" x="229.62852" y="200.964404" transform="rotate(-0 229.62852 200.964404)">allele + region</text>
+    <text style="font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5a6978" x="229.62852" y="200.964404" transform="rotate(-0 229.62852 200.964404)">regions + 7 HOLD</text>
    </g>
    <g id="text_39">
-    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #087d78" x="320.337" y="193.132236" transform="rotate(-0 320.337 193.132236)">Comparison BED</text>
+    <text style="font-weight: 700; font-size: 6.4px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #087d78" x="320.337" y="193.132236" transform="rotate(-0 320.337 193.132236)">Callable BED</text>
    </g>
    <g id="text_40">
-    <text style="font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5a6978" x="320.337" y="200.964404" transform="rotate(-0 320.337 200.964404)">2.058 Gb</text>
+    <text style="font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5a6978" x="320.337" y="200.964404" transform="rotate(-0 320.337 200.964404)">2.141 Gb</text>
    </g>
    <g id="text_41">
     <text style="font-weight: 700; font-size: 7.2px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #172a3a" x="446.47848" y="149.811532" transform="rotate(-0 446.47848 149.811532)">Primary benchmark</text>
@@ -583,7 +583,7 @@ L 97.81776 67.20433
     <text style="font-size: 6.6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #172a3a" x="446.47848" y="182.298855" transform="rotate(-0 446.47848 182.298855)">scoring SNVs</text>
    </g>
    <g id="text_44">
-    <text style="font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5a6978" x="446.47848" y="194.331277" transform="rotate(-0 446.47848 194.331277)">VCF + comparison BED</text>
+    <text style="font-size: 6px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #5a6978" x="446.47848" y="194.331277" transform="rotate(-0 446.47848 194.331277)">VCF + callable BED</text>
    </g>
    <g id="text_45">
     <text style="font-weight: 700; font-size: 6.3px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #5a6978" x="15.6132" y="227.01196" transform="rotate(-0 15.6132 227.01196)">04  CHARACTERIZE LIMITS AND TRANSFER</text>
