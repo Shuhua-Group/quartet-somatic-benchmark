@@ -16,12 +16,6 @@
   "original_frozen_shared_uncompressed_sha256": "dccd7bbd1dfa7952ddfa47b1ab57f31202a8192615bc8221f398cac08e627020",
   "original_frozen_shared_bp": 2140707728,
   "reviewed_HOLD_bases_removed": 7,
-  "previous_comparison_file": "Chinese_Quartet_LCL5_somatic_benchmark_v1.0_GRCh38_HPRC1CPC1.regions.bed.gz",
-  "previous_comparison_bp": 2057510287,
-  "previous_comparison_sha256": "ce4a3965da112c7c2f94635756035bfa6ea07a9b234a265fdf183ef285afa11d",
-  "previous_comparison_is_subset_of_callable": true,
-  "additional_callable_bp": 83197434,
-  "positives_in_previous_comparison": 0,
   "positives_in_callable": 1191,
   "reference_universe": "All chr1-22/X ACGT reference positions including zero-depth positions; 2,900,079,631 bp",
   "frozen_input_resources": [
