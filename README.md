@@ -52,7 +52,7 @@ som.py Chinese_Quartet_LCL5_somatic_benchmark_v1.0_GRCh38_HPRC1CPC1.snv.vcf.gz \
 ```
 
 
-In the `SNVs` row of `quartet_sompy.stats.csv`, use `tp`, `fn` and `recall` for positive-site recovery. We cross-checked these counts in 11 complete callsets with `som.py` 0.3.10. With no validated FP region supplied, `unk` is unclassified query-only output; **do not interpret the generated `fp` or `precision` fields as Quartet performance or calculate F1 from them**. The repository's [positive-site scorer](score_positive.py) additionally reports per-site status and query-only counts:
+In the `SNVs` row of `quartet_sompy.stats.csv`, use `tp`, `fn` and `recall` for positive-site recovery. We cross-checked these counts in 11 complete callsets with `som.py` 0.3.10. The repository's [positive-site scorer](score_positive.py) additionally reports per-site status and query-only counts:
 
 
 ```bash
