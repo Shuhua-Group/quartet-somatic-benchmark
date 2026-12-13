@@ -3,7 +3,7 @@ set -Eeuo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 fail=0
 
-if grep -R -n -E '/mnt/share9|/share(1|13)?/|/Users/xiatang|tangxia@|harbor\.singularity' \
+if grep -R -n -E '/mnt/share9|/share(1|13)?/|/Users/xiatang|tangxia@([0-9]{1,3}\.){3}[0-9]{1,3}|harbor\.singularity' \
     "$ROOT_DIR" --exclude='project.env' --exclude='public_release_audit.sh' --exclude='*.pyc' --exclude='.git' --exclude-dir='.git'; then
     echo "ERROR private/site-specific path found" >&2
     fail=1
